@@ -9,7 +9,7 @@ This repository contains a complete, institutional-grade 3-project equity resear
 
 ## Quick Start (Running the Python Valuation Script)
 ```bash
-git clone https://github.com/<your-username>/hdfc-bank-ib-portfolio.git
+git clone https://github.com/<gobihariharan1729-eng>/hdfc-bank-ib-portfolio.git
 cd hdfc-bank-ib-portfolio
 pip install -r requirements.txt
 python project_2_valuation/hdfc_valuation_sensitivity.py
